@@ -242,8 +242,9 @@ This project is licensed under the **Apache License 2.0** — see the [LICENSE](
 ## 🙏 Acknowledgements
 
 - Dataset: [PhysioNet CT-ICH](https://physionet.org/content/ct-ich/1.3.1/) by Hssayeni et al.
+- Data preprocessing: `prepare_data.py` and `data_process.py` are adapted from the dataset authors' public code (brain windowing, 128×128 crops and the patient-level 5-fold split). I moved it to PyTorch and changed the split to scikit-learn's KFold. The ResUNet model, loss, training loop and threshold search are my own work.
+- Hssayeni, M. D., et al. (2020). Intracranial Hemorrhage Segmentation Using a Deep Convolutional Model. *Data*, 5(1), 14. https://www.mdpi.com/2306-5729/5/1/14
 - Architecture inspired by: [Road Extraction by Deep Residual U-Net](https://arxiv.org/abs/1711.10684) (Zhang et al., 2018)
-
 ---
 
 *If you find this project useful, please ⭐ star the repository!*
